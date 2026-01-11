@@ -1,0 +1,9 @@
+/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar/CMakeFiles/install/strip.dir
+/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar/CMakeFiles/install/local.dir
+/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar/CMakeFiles/install.dir
+/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar/CMakeFiles/list_install_components.dir
+/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar/CMakeFiles/rebuild_cache.dir
+/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar/CMakeFiles/edit_cache.dir
+/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar/CMakeFiles/test.dir
+/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar/CMakeFiles/racecar_uninstall.dir
+/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar/CMakeFiles/uninstall.dir

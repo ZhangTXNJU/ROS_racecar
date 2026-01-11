@@ -1,0 +1,4 @@
+Invoking command in '/home/zhangtx/es_ws/build/turtle_follow': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake /home/zhangtx/es_ws/src/turtle_follow -DCMAKE_INSTALL_PREFIX=/home/zhangtx/es_ws/install/turtle_follow
+Invoked command in '/home/zhangtx/es_ws/build/turtle_follow' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake /home/zhangtx/es_ws/src/turtle_follow -DCMAKE_INSTALL_PREFIX=/home/zhangtx/es_ws/install/turtle_follow
+Invoking command in '/home/zhangtx/es_ws/build/turtle_follow': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake --build /home/zhangtx/es_ws/build/turtle_follow -- -j8 -l8
+Invoked command in '/home/zhangtx/es_ws/build/turtle_follow' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake --build /home/zhangtx/es_ws/build/turtle_follow -- -j8 -l8

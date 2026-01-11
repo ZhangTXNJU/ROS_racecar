@@ -1,0 +1,1 @@
+/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_description/ament_cmake_environment_hooks/local_setup.bash

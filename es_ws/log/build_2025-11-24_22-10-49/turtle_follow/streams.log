@@ -1,0 +1,37 @@
+[0.010s] Invoking command in '/home/zhangtx/es_ws/build/turtle_follow': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake --build /home/zhangtx/es_ws/build/turtle_follow -- -j8 -l8
+[0.058s] [35m[1mScanning dependencies of target tf_listener[0m
+[0.058s] [35m[1mScanning dependencies of target tf_broadcaster[0m
+[0.075s] [ 33%] Built target tf_spawn
+[0.087s] [ 66%] [32mBuilding CXX object CMakeFiles/tf_broadcaster.dir/src/tf_broadcaster.cpp.o[0m
+[0.087s] [ 66%] [32mBuilding CXX object CMakeFiles/tf_listener.dir/src/tf_listener.cpp.o[0m
+[2.487s] [ 83%] [32m[1mLinking CXX executable tf_listener[0m
+[2.666s] [ 83%] Built target tf_listener
+[3.607s] [100%] [32m[1mLinking CXX executable tf_broadcaster[0m
+[3.779s] [100%] Built target tf_broadcaster
+[3.791s] Invoked command in '/home/zhangtx/es_ws/build/turtle_follow' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake --build /home/zhangtx/es_ws/build/turtle_follow -- -j8 -l8
+[3.802s] Invoking command in '/home/zhangtx/es_ws/build/turtle_follow': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake --install /home/zhangtx/es_ws/build/turtle_follow
+[3.808s] -- Install configuration: ""
+[3.808s] -- Installing: /home/zhangtx/es_ws/install/turtle_follow/share/ament_index/resource_index/package_run_dependencies/turtle_follow
+[3.808s] -- Installing: /home/zhangtx/es_ws/install/turtle_follow/share/ament_index/resource_index/parent_prefix_path/turtle_follow
+[3.808s] -- Installing: /home/zhangtx/es_ws/install/turtle_follow/share/turtle_follow/environment/ament_prefix_path.sh
+[3.808s] -- Installing: /home/zhangtx/es_ws/install/turtle_follow/share/turtle_follow/environment/ament_prefix_path.dsv
+[3.809s] -- Installing: /home/zhangtx/es_ws/install/turtle_follow/share/turtle_follow/environment/path.sh
+[3.809s] -- Installing: /home/zhangtx/es_ws/install/turtle_follow/share/turtle_follow/environment/path.dsv
+[3.809s] -- Installing: /home/zhangtx/es_ws/install/turtle_follow/share/turtle_follow/local_setup.bash
+[3.809s] -- Installing: /home/zhangtx/es_ws/install/turtle_follow/share/turtle_follow/local_setup.sh
+[3.809s] -- Installing: /home/zhangtx/es_ws/install/turtle_follow/share/turtle_follow/local_setup.zsh
+[3.810s] -- Installing: /home/zhangtx/es_ws/install/turtle_follow/share/turtle_follow/local_setup.dsv
+[3.810s] -- Installing: /home/zhangtx/es_ws/install/turtle_follow/share/turtle_follow/package.dsv
+[3.810s] -- Installing: /home/zhangtx/es_ws/install/turtle_follow/share/ament_index/resource_index/packages/turtle_follow
+[3.810s] -- Installing: /home/zhangtx/es_ws/install/turtle_follow/share/turtle_follow/cmake/turtle_followConfig.cmake
+[3.810s] -- Installing: /home/zhangtx/es_ws/install/turtle_follow/share/turtle_follow/cmake/turtle_followConfig-version.cmake
+[3.810s] -- Installing: /home/zhangtx/es_ws/install/turtle_follow/share/turtle_follow/package.xml
+[3.811s] -- Installing: /home/zhangtx/es_ws/install/turtle_follow/lib/turtle_follow/tf_spawn
+[3.811s] -- Set runtime path of "/home/zhangtx/es_ws/install/turtle_follow/lib/turtle_follow/tf_spawn" to ""
+[3.812s] -- Installing: /home/zhangtx/es_ws/install/turtle_follow/lib/turtle_follow/tf_broadcaster
+[3.814s] -- Set runtime path of "/home/zhangtx/es_ws/install/turtle_follow/lib/turtle_follow/tf_broadcaster" to ""
+[3.814s] -- Installing: /home/zhangtx/es_ws/install/turtle_follow/lib/turtle_follow/tf_listener
+[3.815s] -- Set runtime path of "/home/zhangtx/es_ws/install/turtle_follow/lib/turtle_follow/tf_listener" to ""
+[3.815s] -- Installing: /home/zhangtx/es_ws/install/turtle_follow/share/turtle_follow/launch
+[3.815s] -- Installing: /home/zhangtx/es_ws/install/turtle_follow/share/turtle_follow/launch/turtle_follow.launch.py
+[3.818s] Invoked command in '/home/zhangtx/es_ws/build/turtle_follow' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake --install /home/zhangtx/es_ws/build/turtle_follow

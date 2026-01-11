@@ -1,0 +1,16 @@
+/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/launch/mux.launch.py
+/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/ament_index/resource_index/package_run_dependencies/racecar
+/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/ament_index/resource_index/parent_prefix_path/racecar
+/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/environment/ament_prefix_path.sh
+/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/environment/ament_prefix_path.dsv
+/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/environment/path.sh
+/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/environment/path.dsv
+/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/local_setup.bash
+/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/local_setup.sh
+/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/local_setup.zsh
+/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/local_setup.dsv
+/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/package.dsv
+/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/ament_index/resource_index/packages/racecar
+/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/cmake/racecarConfig.cmake
+/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/cmake/racecarConfig-version.cmake
+/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/package.xml

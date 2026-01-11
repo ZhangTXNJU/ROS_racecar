@@ -1,0 +1,44 @@
+[0.473s] Invoking command in '/home/zhangtx/sim_ws/src/f1tenth_gym_ros': PYTHONPATH=/home/zhangtx/sim_ws/build/f1tenth_gym_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zhangtx/sim_ws/install/f1tenth_gym_ros/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../sim_ws/build/f1tenth_gym_ros build --build-base /home/zhangtx/sim_ws/build/f1tenth_gym_ros/build install --record /home/zhangtx/sim_ws/build/f1tenth_gym_ros/install.log --single-version-externally-managed install_data
+[0.596s] running egg_info
+[0.596s] creating ../../sim_ws/build/f1tenth_gym_ros/f1tenth_gym_ros.egg-info
+[0.596s] writing ../../sim_ws/build/f1tenth_gym_ros/f1tenth_gym_ros.egg-info/PKG-INFO
+[0.596s] writing dependency_links to ../../sim_ws/build/f1tenth_gym_ros/f1tenth_gym_ros.egg-info/dependency_links.txt
+[0.596s] writing entry points to ../../sim_ws/build/f1tenth_gym_ros/f1tenth_gym_ros.egg-info/entry_points.txt
+[0.596s] writing requirements to ../../sim_ws/build/f1tenth_gym_ros/f1tenth_gym_ros.egg-info/requires.txt
+[0.597s] writing top-level names to ../../sim_ws/build/f1tenth_gym_ros/f1tenth_gym_ros.egg-info/top_level.txt
+[0.597s] writing manifest file '../../sim_ws/build/f1tenth_gym_ros/f1tenth_gym_ros.egg-info/SOURCES.txt'
+[0.613s] reading manifest file '../../sim_ws/build/f1tenth_gym_ros/f1tenth_gym_ros.egg-info/SOURCES.txt'
+[0.614s] writing manifest file '../../sim_ws/build/f1tenth_gym_ros/f1tenth_gym_ros.egg-info/SOURCES.txt'
+[0.614s] running build
+[0.614s] running build_py
+[0.614s] creating /home/zhangtx/sim_ws/build/f1tenth_gym_ros/build
+[0.614s] creating /home/zhangtx/sim_ws/build/f1tenth_gym_ros/build/lib
+[0.614s] creating /home/zhangtx/sim_ws/build/f1tenth_gym_ros/build/lib/f1tenth_gym_ros
+[0.614s] copying f1tenth_gym_ros/__init__.py -> /home/zhangtx/sim_ws/build/f1tenth_gym_ros/build/lib/f1tenth_gym_ros
+[0.614s] copying f1tenth_gym_ros/gym_bridge.py -> /home/zhangtx/sim_ws/build/f1tenth_gym_ros/build/lib/f1tenth_gym_ros
+[0.615s] running install
+[0.615s] running install_lib
+[0.616s] creating /home/zhangtx/sim_ws/install/f1tenth_gym_ros/lib/python3.8/site-packages/f1tenth_gym_ros
+[0.616s] copying /home/zhangtx/sim_ws/build/f1tenth_gym_ros/build/lib/f1tenth_gym_ros/__init__.py -> /home/zhangtx/sim_ws/install/f1tenth_gym_ros/lib/python3.8/site-packages/f1tenth_gym_ros
+[0.616s] copying /home/zhangtx/sim_ws/build/f1tenth_gym_ros/build/lib/f1tenth_gym_ros/gym_bridge.py -> /home/zhangtx/sim_ws/install/f1tenth_gym_ros/lib/python3.8/site-packages/f1tenth_gym_ros
+[0.616s] byte-compiling /home/zhangtx/sim_ws/install/f1tenth_gym_ros/lib/python3.8/site-packages/f1tenth_gym_ros/__init__.py to __init__.cpython-38.pyc
+[0.617s] byte-compiling /home/zhangtx/sim_ws/install/f1tenth_gym_ros/lib/python3.8/site-packages/f1tenth_gym_ros/gym_bridge.py to gym_bridge.cpython-38.pyc
+[0.619s] running install_data
+[0.619s] creating /home/zhangtx/sim_ws/install/f1tenth_gym_ros/share/ament_index
+[0.619s] creating /home/zhangtx/sim_ws/install/f1tenth_gym_ros/share/ament_index/resource_index
+[0.619s] creating /home/zhangtx/sim_ws/install/f1tenth_gym_ros/share/ament_index/resource_index/packages
+[0.619s] copying resource/f1tenth_gym_ros -> /home/zhangtx/sim_ws/install/f1tenth_gym_ros/share/ament_index/resource_index/packages
+[0.619s] copying package.xml -> /home/zhangtx/sim_ws/install/f1tenth_gym_ros/share/f1tenth_gym_ros
+[0.619s] creating /home/zhangtx/sim_ws/install/f1tenth_gym_ros/share/f1tenth_gym_ros/launch
+[0.619s] copying launch/gym_bridge_launch.py -> /home/zhangtx/sim_ws/install/f1tenth_gym_ros/share/f1tenth_gym_ros/launch
+[0.620s] copying launch/ego_racecar.xacro -> /home/zhangtx/sim_ws/install/f1tenth_gym_ros/share/f1tenth_gym_ros/launch
+[0.620s] copying launch/opp_racecar.xacro -> /home/zhangtx/sim_ws/install/f1tenth_gym_ros/share/f1tenth_gym_ros/launch
+[0.620s] copying launch/gym_bridge.rviz -> /home/zhangtx/sim_ws/install/f1tenth_gym_ros/share/f1tenth_gym_ros/launch
+[0.621s] creating /home/zhangtx/sim_ws/install/f1tenth_gym_ros/share/f1tenth_gym_ros/config
+[0.621s] copying config/sim.yaml -> /home/zhangtx/sim_ws/install/f1tenth_gym_ros/share/f1tenth_gym_ros/config
+[0.621s] running install_egg_info
+[0.621s] Copying ../../sim_ws/build/f1tenth_gym_ros/f1tenth_gym_ros.egg-info to /home/zhangtx/sim_ws/install/f1tenth_gym_ros/lib/python3.8/site-packages/f1tenth_gym_ros-0.0.0-py3.8.egg-info
+[0.622s] running install_scripts
+[0.631s] Installing gym_bridge script to /home/zhangtx/sim_ws/install/f1tenth_gym_ros/lib/f1tenth_gym_ros
+[0.631s] writing list of installed files to '/home/zhangtx/sim_ws/build/f1tenth_gym_ros/install.log'
+[0.643s] Invoked command in '/home/zhangtx/sim_ws/src/f1tenth_gym_ros' returned '0': PYTHONPATH=/home/zhangtx/sim_ws/build/f1tenth_gym_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zhangtx/sim_ws/install/f1tenth_gym_ros/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../sim_ws/build/f1tenth_gym_ros build --build-base /home/zhangtx/sim_ws/build/f1tenth_gym_ros/build install --record /home/zhangtx/sim_ws/build/f1tenth_gym_ros/install.log --single-version-externally-managed install_data

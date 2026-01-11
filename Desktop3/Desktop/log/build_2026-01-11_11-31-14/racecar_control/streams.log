@@ -1,0 +1,52 @@
+[0.015s] Invoking command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_control': CMAKE_PREFIX_PATH=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar:/opt/ros/foxy /bin/cmake /home/zhangtx/f1tenth_project/Desktop3/Desktop/src/racecar_control -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control
+[0.079s] -- The C compiler identification is GNU 11.4.0
+[0.128s] -- The CXX compiler identification is GNU 11.4.0
+[0.131s] -- Check for working C compiler: /bin/cc
+[0.203s] -- Check for working C compiler: /bin/cc -- works
+[0.203s] -- Detecting C compiler ABI info
+[0.271s] -- Detecting C compiler ABI info - done
+[0.278s] -- Detecting C compile features
+[0.278s] -- Detecting C compile features - done
+[0.280s] -- Check for working CXX compiler: /bin/c++
+[0.363s] -- Check for working CXX compiler: /bin/c++ -- works
+[0.363s] -- Detecting CXX compiler ABI info
+[0.441s] -- Detecting CXX compiler ABI info - done
+[0.450s] -- Detecting CXX compile features
+[0.450s] -- Detecting CXX compile features - done
+[0.452s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[0.471s] -- Found PythonInterp: /bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[0.472s] -- Using PYTHON_EXECUTABLE: /bin/python3
+[0.618s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.709s] -- Configuring done
+[0.711s] -- Generating done
+[0.712s] -- Build files have been written to: /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_control
+[0.716s] Invoked command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_control' returned '0': CMAKE_PREFIX_PATH=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar:/opt/ros/foxy /bin/cmake /home/zhangtx/f1tenth_project/Desktop3/Desktop/src/racecar_control -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control
+[0.720s] Invoking command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_control': CMAKE_PREFIX_PATH=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar:/opt/ros/foxy /bin/cmake --build /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_control -- -j8 -l8
+[0.760s] Invoked command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_control' returned '0': CMAKE_PREFIX_PATH=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar:/opt/ros/foxy /bin/cmake --build /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_control -- -j8 -l8
+[0.764s] Invoking command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_control': CMAKE_PREFIX_PATH=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar:/opt/ros/foxy /bin/cmake --install /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_control
+[0.772s] -- Install configuration: ""
+[0.772s] -- Execute custom install script
+[0.773s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/config/racecar_control.yaml
+[0.781s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/launch/gazebo_sim_joy.launch
+[0.789s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/launch/racecar_control.launch
+[0.797s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/launch/racecar_control.launch.py
+[0.805s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/launch/teleop.launch
+[0.816s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/launch/teleop.launch.py
+[0.827s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/lib/racecar_control/keyboard_teleop.py
+[0.837s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/lib/racecar_control/servo_commands.py
+[0.846s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/ament_index/resource_index/package_run_dependencies/racecar_control
+[0.854s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/ament_index/resource_index/parent_prefix_path/racecar_control
+[0.862s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/environment/ament_prefix_path.sh
+[0.870s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/environment/ament_prefix_path.dsv
+[0.878s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/environment/path.sh
+[0.886s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/environment/path.dsv
+[0.894s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/local_setup.bash
+[0.901s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/local_setup.sh
+[0.909s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/local_setup.zsh
+[0.916s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/local_setup.dsv
+[0.927s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/package.dsv
+[0.937s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/ament_index/resource_index/packages/racecar_control
+[0.946s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/cmake/racecar_controlConfig.cmake
+[0.955s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/cmake/racecar_controlConfig-version.cmake
+[0.963s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/package.xml
+[0.973s] Invoked command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_control' returned '0': CMAKE_PREFIX_PATH=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar:/opt/ros/foxy /bin/cmake --install /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_control

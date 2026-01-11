@@ -1,0 +1,1 @@
+rclcpp;rclpy;ackermann_msgs;geometry_msgs;sensor_msgs;std_msgs;nav_msgs;cv_bridge;image_transport;gazebo_ros;trajectory_msgs;tf2_ros;robot_state_publisher;xacro;racecar_description;python3-scipy;python3-numpy;python3-opencv

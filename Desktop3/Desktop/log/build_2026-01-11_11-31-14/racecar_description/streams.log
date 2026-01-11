@@ -1,0 +1,272 @@
+[0.021s] Invoking command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake /home/zhangtx/f1tenth_project/Desktop3/Desktop/src/racecar_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description
+[0.093s] -- The C compiler identification is GNU 11.4.0
+[0.146s] -- The CXX compiler identification is GNU 11.4.0
+[0.149s] -- Check for working C compiler: /bin/cc
+[0.241s] -- Check for working C compiler: /bin/cc -- works
+[0.241s] -- Detecting C compiler ABI info
+[0.329s] -- Detecting C compiler ABI info - done
+[0.338s] -- Detecting C compile features
+[0.338s] -- Detecting C compile features - done
+[0.340s] -- Check for working CXX compiler: /bin/c++
+[0.432s] -- Check for working CXX compiler: /bin/c++ -- works
+[0.433s] -- Detecting CXX compiler ABI info
+[0.516s] -- Detecting CXX compiler ABI info - done
+[0.523s] -- Detecting CXX compile features
+[0.524s] -- Detecting CXX compile features - done
+[0.526s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[0.547s] -- Found PythonInterp: /bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[0.547s] -- Using PYTHON_EXECUTABLE: /bin/python3
+[0.698s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.780s] -- Configuring done
+[0.782s] -- Generating done
+[0.784s] -- Build files have been written to: /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_description
+[0.788s] Invoked command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake /home/zhangtx/f1tenth_project/Desktop3/Desktop/src/racecar_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description
+[0.793s] Invoking command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake --build /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_description -- -j8 -l8
+[0.843s] Invoked command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake --build /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_description -- -j8 -l8
+[0.855s] Invoking command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake --install /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_description
+[0.863s] -- Install configuration: ""
+[0.864s] -- Execute custom install script
+[0.864s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/meshes/barca_track.DAE
+[0.873s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/meshes/chassis.STL
+[0.881s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/meshes/chassis.dae
+[0.890s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/meshes/cone.dae
+[0.898s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/meshes/hokuyo.dae
+[0.906s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/meshes/left_front_wheel.STL
+[0.913s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/meshes/left_front_wheel.dae
+[0.923s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/meshes/left_rear_wheel.STL
+[0.932s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/meshes/left_rear_wheel.dae
+[0.942s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/meshes/left_steering_hinge.STL
+[0.951s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/meshes/left_steering_hinge.dae
+[0.960s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/meshes/levine_track.dae
+[0.967s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/meshes/parking_1.dae
+[0.977s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/meshes/porto_race_track.DAE
+[0.986s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/meshes/right_front_wheel.STL
+[0.995s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/meshes/right_front_wheel.dae
+[1.006s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/meshes/right_rear_wheel.STL
+[1.014s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/meshes/right_rear_wheel.dae
+[1.023s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/meshes/right_steering_hinge.STL
+[1.033s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/meshes/right_steering_hinge.dae
+[1.043s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/meshes/walker_racecourse.dae
+[1.054s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/MIT_Tunnel/model.config
+[1.063s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/MIT_Tunnel/model.sdf
+[1.074s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker0/marker0/marker0/model-1_5.sdf
+[1.082s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker0/marker0/marker0/model.config
+[1.091s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker0/marker0/model-1_5.sdf
+[1.099s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker0/marker0/model.config
+[1.112s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker0/materials/textures/Marker0.png
+[1.121s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker0/meshes/Marker0.dae
+[1.130s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker0/model-1_4.sdf
+[1.139s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker0/model-1_5.sdf
+[1.148s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker0/model.config
+[1.157s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker0/model.sdf
+[1.165s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker1/marker0/marker0/model-1_5.sdf
+[1.174s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker1/marker0/marker0/model.config
+[1.182s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker1/marker0/model-1_5.sdf
+[1.191s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker1/marker0/model.config
+[1.197s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker1/materials/textures/Marker1.png
+[1.206s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker1/meshes/Marker1.dae
+[1.216s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker1/model-1_4.sdf
+[1.227s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker1/model-1_5.sdf
+[1.236s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker1/model.config
+[1.246s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker1/model.sdf
+[1.255s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker10/marker0/marker0/model-1_5.sdf
+[1.264s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker10/marker0/marker0/model.config
+[1.272s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker10/marker0/model-1_5.sdf
+[1.280s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker10/marker0/model.config
+[1.287s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker10/materials/textures/Marker10.png
+[1.294s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker10/meshes/Marker10.dae
+[1.303s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker10/model-1_4.sdf
+[1.312s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker10/model-1_5.sdf
+[1.322s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker10/model.config
+[1.331s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker10/model.sdf
+[1.339s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker11/marker0/marker0/model-1_5.sdf
+[1.346s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker11/marker0/marker0/model.config
+[1.354s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker11/marker0/model-1_5.sdf
+[1.364s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker11/marker0/model.config
+[1.372s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker11/materials/textures/Marker11.png
+[1.380s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker11/meshes/Marker11.dae
+[1.388s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker11/model-1_4.sdf
+[1.397s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker11/model-1_5.sdf
+[1.406s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker11/model.config
+[1.415s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker11/model.sdf
+[1.423s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker12/marker0/marker0/model-1_5.sdf
+[1.434s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker12/marker0/marker0/model.config
+[1.444s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker12/marker0/model-1_5.sdf
+[1.453s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker12/marker0/model.config
+[1.464s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker12/materials/textures/Marker12.png
+[1.473s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker12/meshes/Marker12.dae
+[1.484s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker12/model-1_4.sdf
+[1.489s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker12/model-1_5.sdf
+[1.497s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker12/model.config
+[1.505s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker12/model.sdf
+[1.516s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker13/marker0/marker0/model-1_5.sdf
+[1.524s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker13/marker0/marker0/model.config
+[1.534s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker13/marker0/model-1_5.sdf
+[1.542s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker13/marker0/model.config
+[1.549s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker13/materials/textures/Marker13.png
+[1.556s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker13/meshes/Marker13.dae
+[1.563s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker13/model-1_4.sdf
+[1.569s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker13/model-1_5.sdf
+[1.576s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker13/model.config
+[1.582s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker13/model.sdf
+[1.588s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker14/marker0/marker0/model-1_5.sdf
+[1.594s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker14/marker0/marker0/model.config
+[1.600s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker14/marker0/model-1_5.sdf
+[1.609s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker14/marker0/model.config
+[1.619s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker14/materials/textures/Marker14.png
+[1.626s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker14/meshes/Marker14.dae
+[1.634s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker14/model-1_4.sdf
+[1.641s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker14/model-1_5.sdf
+[1.648s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker14/model.config
+[1.655s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker14/model.sdf
+[1.662s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker15/marker0/marker0/model-1_5.sdf
+[1.668s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker15/marker0/marker0/model.config
+[1.674s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker15/marker0/model-1_5.sdf
+[1.680s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker15/marker0/model.config
+[1.687s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker15/materials/textures/Marker15.png
+[1.693s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker15/meshes/Marker15.dae
+[1.700s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker15/model-1_4.sdf
+[1.709s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker15/model-1_5.sdf
+[1.717s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker15/model.config
+[1.726s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker15/model.sdf
+[1.736s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker16/marker0/marker0/model-1_5.sdf
+[1.749s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker16/marker0/marker0/model.config
+[1.759s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker16/marker0/model-1_5.sdf
+[1.766s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker16/marker0/model.config
+[1.774s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker16/materials/textures/Marker16.png
+[1.781s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker16/meshes/Marker16.dae
+[1.788s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker16/model-1_4.sdf
+[1.795s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker16/model-1_5.sdf
+[1.802s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker16/model.config
+[1.810s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker16/model.sdf
+[1.820s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker17/marker0/marker0/model-1_5.sdf
+[1.829s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker17/marker0/marker0/model.config
+[1.839s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker17/marker0/model-1_5.sdf
+[1.847s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker17/marker0/model.config
+[1.857s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker17/materials/textures/Marker17.png
+[1.865s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker17/meshes/Marker17.dae
+[1.874s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker17/model-1_4.sdf
+[1.884s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker17/model-1_5.sdf
+[1.894s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker17/model.config
+[1.904s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker17/model.sdf
+[1.915s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker2/marker0/marker0/model-1_5.sdf
+[1.926s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker2/marker0/marker0/model.config
+[1.935s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker2/marker0/model-1_5.sdf
+[1.948s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker2/marker0/model.config
+[1.958s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker2/materials/textures/Marker2.png
+[1.967s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker2/meshes/Marker2.dae
+[1.976s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker2/model-1_4.sdf
+[1.986s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker2/model-1_5.sdf
+[1.997s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker2/model.config
+[2.021s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker2/model.sdf
+[2.042s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker3/marker0/marker0/model-1_5.sdf
+[2.056s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker3/marker0/marker0/model.config
+[2.068s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker3/marker0/model-1_5.sdf
+[2.077s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker3/marker0/model.config
+[2.088s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker3/materials/textures/Marker3.png
+[2.096s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker3/meshes/Marker3.dae
+[2.104s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker3/model-1_4.sdf
+[2.134s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker3/model-1_5.sdf
+[2.145s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker3/model.config
+[2.156s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker3/model.sdf
+[2.165s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker4/marker0/marker0/model-1_5.sdf
+[2.176s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker4/marker0/marker0/model.config
+[2.187s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker4/marker0/model-1_5.sdf
+[2.200s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker4/marker0/model.config
+[2.232s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker4/materials/textures/Marker4.png
+[2.246s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker4/meshes/Marker4.dae
+[2.257s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker4/model-1_4.sdf
+[2.269s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker4/model-1_5.sdf
+[2.280s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker4/model.config
+[2.291s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker4/model.sdf
+[2.314s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker5/marker0/marker0/model-1_5.sdf
+[2.324s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker5/marker0/marker0/model.config
+[2.339s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker5/marker0/model-1_5.sdf
+[2.346s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker5/marker0/model.config
+[2.358s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker5/materials/textures/Marker5.png
+[2.368s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker5/meshes/Marker5.dae
+[2.379s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker5/model-1_4.sdf
+[2.389s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker5/model-1_5.sdf
+[2.400s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker5/model.config
+[2.410s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker5/model.sdf
+[2.420s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker6/marker0/marker0/model-1_5.sdf
+[2.441s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker6/marker0/marker0/model.config
+[2.451s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker6/marker0/model-1_5.sdf
+[2.459s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker6/marker0/model.config
+[2.468s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker6/materials/textures/Marker6.png
+[2.476s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker6/meshes/Marker6.dae
+[2.485s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker6/model-1_4.sdf
+[2.493s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker6/model-1_5.sdf
+[2.500s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker6/model.config
+[2.510s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker6/model.sdf
+[2.520s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker7/marker0/marker0/model-1_5.sdf
+[2.530s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker7/marker0/marker0/model.config
+[2.540s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker7/marker0/model-1_5.sdf
+[2.547s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker7/marker0/model.config
+[2.558s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker7/materials/textures/Marker7.png
+[2.565s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker7/meshes/Marker7.dae
+[2.575s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker7/model-1_4.sdf
+[2.584s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker7/model-1_5.sdf
+[2.591s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker7/model.config
+[2.599s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker7/model.sdf
+[2.607s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker8/marker0/marker0/model-1_5.sdf
+[2.615s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker8/marker0/marker0/model.config
+[2.624s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker8/marker0/model-1_5.sdf
+[2.634s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker8/marker0/model.config
+[2.643s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker8/materials/textures/Marker8.png
+[2.650s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker8/meshes/Marker8.dae
+[2.661s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker8/model-1_4.sdf
+[2.669s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker8/model-1_5.sdf
+[2.676s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker8/model.config
+[2.682s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker8/model.sdf
+[2.689s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker9/marker0/marker0/model-1_5.sdf
+[2.695s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker9/marker0/marker0/model.config
+[2.701s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker9/marker0/model-1_5.sdf
+[2.709s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker9/marker0/model.config
+[2.717s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker9/materials/textures/Marker9.png
+[2.726s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker9/meshes/Marker9.dae
+[2.737s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker9/model-1_4.sdf
+[2.745s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker9/model-1_5.sdf
+[2.753s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker9/model.config
+[2.763s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/ar_tags/marker9/model.sdf
+[2.771s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/barca_track/model.config
+[2.779s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/barca_track/model.sdf
+[2.787s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/cone/model.config
+[2.795s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/cone/model.sdf
+[2.804s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/levine_track/model.config
+[2.813s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/levine_track/model.sdf
+[2.823s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/my_ground_plane/materials/scripts/my_ground_plane.material
+[2.831s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/my_ground_plane/materials/textures/MyImage.png
+[2.839s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/my_ground_plane/materials/textures/MyImage.png.tar.gz
+[2.846s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/my_ground_plane/materials/textures/MyImage/MyImage.JPG
+[2.854s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/my_ground_plane/materials/textures/MyImage/MyImage.png
+[2.862s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/my_ground_plane/model.config
+[2.869s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/my_ground_plane/model.sdf
+[2.875s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/parking_1/model.config
+[2.882s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/parking_1/model.sdf
+[2.888s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/porto_track/model.config
+[2.895s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/porto_track/model.sdf
+[2.901s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/runway/model.config
+[2.908s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/runway/model.sdf
+[2.916s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/walker_racecourse/model.config
+[2.925s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/models/walker_racecourse/model.sdf
+[2.934s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/urdf/macros.xacro
+[2.943s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/urdf/materials.xacro
+[2.951s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/urdf/racecar.gazebo
+[2.962s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/urdf/racecar.xacro
+[2.971s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/ament_index/resource_index/package_run_dependencies/racecar_description
+[2.980s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/ament_index/resource_index/parent_prefix_path/racecar_description
+[2.992s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/environment/ament_prefix_path.sh
+[3.003s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/environment/ament_prefix_path.dsv
+[3.014s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/environment/path.sh
+[3.025s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/environment/path.dsv
+[3.034s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/local_setup.bash
+[3.045s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/local_setup.sh
+[3.055s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/local_setup.zsh
+[3.063s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/local_setup.dsv
+[3.071s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/package.dsv
+[3.081s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/ament_index/resource_index/packages/racecar_description
+[3.089s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/cmake/racecar_descriptionConfig.cmake
+[3.098s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/cmake/racecar_descriptionConfig-version.cmake
+[3.105s] -- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/package.xml
+[3.120s] Invoked command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake --install /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_description

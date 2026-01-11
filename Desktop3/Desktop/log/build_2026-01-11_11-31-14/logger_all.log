@@ -1,0 +1,461 @@
+[0.174s] DEBUG:colcon:Command line arguments: ['/bin/colcon', 'build', '--symlink-install', '--allow-overriding', 'ackermann_msgs']
+[0.174s] DEBUG:colcon:Parsed command line arguments: Namespace(allow_overriding=['ackermann_msgs'], ament_cmake_args=None, base_paths=['.'], build_base='build', catkin_cmake_args=None, catkin_skip_building_tests=False, cmake_args=None, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, cmake_target=None, cmake_target_skip_unavailable=False, continue_on_error=False, event_handlers=None, executor='parallel', ignore_user_meta=False, install_base='install', log_base=None, log_level=None, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7fc581b08370>>, merge_install=False, metas=['./colcon.meta'], packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_end=None, packages_ignore=None, packages_ignore_regex=None, packages_select=None, packages_select_build_failed=False, packages_select_by_dep=None, packages_select_regex=None, packages_select_test_failures=False, packages_skip=None, packages_skip_build_finished=False, packages_skip_by_dep=None, packages_skip_regex=None, packages_skip_test_passed=False, packages_skip_up_to=None, packages_start=None, packages_up_to=None, packages_up_to_regex=None, parallel_workers=8, paths=None, symlink_install=True, test_result_base=None, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7fc581b08370>, verb_name='build', verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7fc581b08ac0>)
+[0.307s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.307s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.307s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.307s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.307s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.307s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.307s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/zhangtx/f1tenth_project/Desktop3/Desktop'
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.331s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.331s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.331s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.331s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.331s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.331s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.331s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.331s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.331s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.331s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.331s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar) by extensions ['ignore', 'ignore_ament_install']
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar) by extension 'ignore'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar) by extension 'ignore_ament_install'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar) by extensions ['colcon_pkg']
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar) by extension 'colcon_pkg'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar) by extensions ['colcon_meta']
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar) by extension 'colcon_meta'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar) by extensions ['ros']
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar) by extension 'ros'
+[0.333s] DEBUG:colcon.colcon_core.package_identification:Package 'src/racecar' with type 'ros.ament_cmake' and name 'racecar'
+[0.333s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar_control) by extensions ['ignore', 'ignore_ament_install']
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar_control) by extension 'ignore'
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar_control) by extension 'ignore_ament_install'
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar_control) by extensions ['colcon_pkg']
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar_control) by extension 'colcon_pkg'
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar_control) by extensions ['colcon_meta']
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar_control) by extension 'colcon_meta'
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar_control) by extensions ['ros']
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar_control) by extension 'ros'
+[0.334s] DEBUG:colcon.colcon_core.package_identification:Package 'src/racecar_control' with type 'ros.ament_cmake' and name 'racecar_control'
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar_description) by extensions ['ignore', 'ignore_ament_install']
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar_description) by extension 'ignore'
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar_description) by extension 'ignore_ament_install'
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar_description) by extensions ['colcon_pkg']
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar_description) by extension 'colcon_pkg'
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar_description) by extensions ['colcon_meta']
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar_description) by extension 'colcon_meta'
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar_description) by extensions ['ros']
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar_description) by extension 'ros'
+[0.335s] DEBUG:colcon.colcon_core.package_identification:Package 'src/racecar_description' with type 'ros.ament_cmake' and name 'racecar_description'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar_gazebo) by extension 'ignore'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar_gazebo) by extension 'ignore_ament_install'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar_gazebo) by extensions ['colcon_pkg']
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar_gazebo) by extension 'colcon_pkg'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar_gazebo) by extensions ['colcon_meta']
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar_gazebo) by extension 'colcon_meta'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar_gazebo) by extensions ['ros']
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(src/racecar_gazebo) by extension 'ros'
+[0.336s] DEBUG:colcon.colcon_core.package_identification:Package 'src/racecar_gazebo' with type 'ros.ament_cmake' and name 'racecar_gazebo'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/system) by extensions ['ignore', 'ignore_ament_install']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/system) by extension 'ignore'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/system) by extension 'ignore_ament_install'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/system) by extensions ['colcon_pkg']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/system) by extension 'colcon_pkg'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/system) by extensions ['colcon_meta']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/system) by extension 'colcon_meta'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/system) by extensions ['ros']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/system) by extension 'ros'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/system) by extensions ['cmake', 'python']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/system) by extension 'cmake'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/system) by extension 'python'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/system) by extensions ['python_setup_py']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/system) by extension 'python_setup_py'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/system/ackermann_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/system/ackermann_msgs) by extension 'ignore'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/system/ackermann_msgs) by extension 'ignore_ament_install'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/system/ackermann_msgs) by extensions ['colcon_pkg']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/system/ackermann_msgs) by extension 'colcon_pkg'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/system/ackermann_msgs) by extensions ['colcon_meta']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/system/ackermann_msgs) by extension 'colcon_meta'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/system/ackermann_msgs) by extensions ['ros']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/system/ackermann_msgs) by extension 'ros'
+[0.337s] DEBUG:colcon.colcon_core.package_identification:Package 'src/system/ackermann_msgs' with type 'ros.ament_cmake' and name 'ackermann_msgs'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/system/hokuyo_node) by extensions ['ignore', 'ignore_ament_install']
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/system/hokuyo_node) by extension 'ignore'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/system/hokuyo_node) ignored
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/system/joystick_drivers) by extensions ['ignore', 'ignore_ament_install']
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/system/joystick_drivers) by extension 'ignore'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/system/joystick_drivers) ignored
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/system/racecar_old) by extensions ['ignore', 'ignore_ament_install']
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/system/racecar_old) by extension 'ignore'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/system/racecar_old) ignored
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/system/serial) by extensions ['ignore', 'ignore_ament_install']
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/system/serial) by extension 'ignore'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/system/serial) ignored
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/system/vesc) by extensions ['ignore', 'ignore_ament_install']
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/system/vesc) by extension 'ignore'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/system/vesc) ignored
+[0.338s] Level 1:colcon.colcon_core.package_identification:_identify(src/system/waypoint_logger) by extensions ['ignore', 'ignore_ament_install']
+[0.338s] Level 1:colcon.colcon_core.package_identification:_identify(src/system/waypoint_logger) by extension 'ignore'
+[0.338s] Level 1:colcon.colcon_core.package_identification:_identify(src/system/waypoint_logger) ignored
+[0.338s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.338s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.338s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.338s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.338s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.349s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.349s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.350s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.350s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.350s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.350s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.350s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.350s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.350s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.350s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.351s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.351s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.351s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 0 installed packages in /home/zhangtx/f1tenth_project/Desktop3/Desktop/install
+[0.353s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 322 installed packages in /opt/ros/foxy
+[0.354s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'ackermann_msgs' build argument 'cmake_args' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'ackermann_msgs' build argument 'cmake_target' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'ackermann_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'ackermann_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'ackermann_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'ackermann_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'ackermann_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'ackermann_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'ackermann_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.410s] DEBUG:colcon.colcon_core.verb:Building package 'ackermann_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/ackermann_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs', 'merge_install': False, 'path': '/home/zhangtx/f1tenth_project/Desktop3/Desktop/src/system/ackermann_msgs', 'symlink_install': True, 'test_result_base': None}
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'racecar' build argument 'cmake_args' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'racecar' build argument 'cmake_target' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'racecar' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'racecar' build argument 'cmake_clean_cache' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'racecar' build argument 'cmake_clean_first' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'racecar' build argument 'cmake_force_configure' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'racecar' build argument 'ament_cmake_args' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'racecar' build argument 'catkin_cmake_args' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'racecar' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.410s] DEBUG:colcon.colcon_core.verb:Building package 'racecar' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar', 'merge_install': False, 'path': '/home/zhangtx/f1tenth_project/Desktop3/Desktop/src/racecar', 'symlink_install': True, 'test_result_base': None}
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'racecar_description' build argument 'cmake_args' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'racecar_description' build argument 'cmake_target' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'racecar_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'racecar_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'racecar_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'racecar_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'racecar_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'racecar_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'racecar_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.411s] DEBUG:colcon.colcon_core.verb:Building package 'racecar_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description', 'merge_install': False, 'path': '/home/zhangtx/f1tenth_project/Desktop3/Desktop/src/racecar_description', 'symlink_install': True, 'test_result_base': None}
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'racecar_control' build argument 'cmake_args' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'racecar_control' build argument 'cmake_target' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'racecar_control' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'racecar_control' build argument 'cmake_clean_cache' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'racecar_control' build argument 'cmake_clean_first' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'racecar_control' build argument 'cmake_force_configure' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'racecar_control' build argument 'ament_cmake_args' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'racecar_control' build argument 'catkin_cmake_args' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'racecar_control' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.411s] DEBUG:colcon.colcon_core.verb:Building package 'racecar_control' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_control', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control', 'merge_install': False, 'path': '/home/zhangtx/f1tenth_project/Desktop3/Desktop/src/racecar_control', 'symlink_install': True, 'test_result_base': None}
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'racecar_gazebo' build argument 'cmake_args' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'racecar_gazebo' build argument 'cmake_target' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'racecar_gazebo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'racecar_gazebo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'racecar_gazebo' build argument 'cmake_clean_first' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'racecar_gazebo' build argument 'cmake_force_configure' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'racecar_gazebo' build argument 'ament_cmake_args' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'racecar_gazebo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'racecar_gazebo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.412s] DEBUG:colcon.colcon_core.verb:Building package 'racecar_gazebo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_gazebo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo', 'merge_install': False, 'path': '/home/zhangtx/f1tenth_project/Desktop3/Desktop/src/racecar_gazebo', 'symlink_install': True, 'test_result_base': None}
+[0.412s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.412s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.413s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/src/system/ackermann_msgs' with build type 'ament_cmake'
+[0.413s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/src/system/ackermann_msgs'
+[0.417s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.417s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.417s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.424s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/src/racecar_description' with build type 'ament_cmake'
+[0.424s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/src/racecar_description'
+[0.425s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.425s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.431s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/src/racecar' with build type 'ament_cmake'
+[0.432s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/src/racecar'
+[0.432s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.432s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.443s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/ackermann_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake /home/zhangtx/f1tenth_project/Desktop3/Desktop/src/system/ackermann_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs
+[0.448s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake /home/zhangtx/f1tenth_project/Desktop3/Desktop/src/racecar_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description
+[0.458s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake /home/zhangtx/f1tenth_project/Desktop3/Desktop/src/racecar -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar
+[1.219s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake /home/zhangtx/f1tenth_project/Desktop3/Desktop/src/racecar_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description
+[1.220s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake --build /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_description -- -j8 -l8
+[1.240s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake /home/zhangtx/f1tenth_project/Desktop3/Desktop/src/racecar -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar
+[1.241s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake --build /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar -- -j8 -l8
+[1.270s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake --build /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_description -- -j8 -l8
+[1.283s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake --install /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_description
+[1.285s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake --build /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar -- -j8 -l8
+[1.287s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake --install /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar
+[1.454s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(racecar)
+[1.455s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake --install /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar
+[1.457s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar' for CMake module files
+[1.457s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar' for CMake config files
+[1.457s] Level 1:colcon.colcon_core.shell:create_environment_hook('racecar', 'cmake_prefix_path')
+[1.458s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/hook/cmake_prefix_path.ps1'
+[1.458s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/hook/cmake_prefix_path.dsv'
+[1.459s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/hook/cmake_prefix_path.sh'
+[1.459s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/bin'
+[1.459s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/lib/pkgconfig/racecar.pc'
+[1.460s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/lib/python3.8/site-packages'
+[1.460s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/bin'
+[1.460s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/package.ps1'
+[1.461s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/package.dsv'
+[1.461s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/package.sh'
+[1.462s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/package.bash'
+[1.462s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/package.zsh'
+[1.463s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/colcon-core/packages/racecar)
+[1.463s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(racecar)
+[1.464s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar' for CMake module files
+[1.464s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar' for CMake config files
+[1.464s] Level 1:colcon.colcon_core.shell:create_environment_hook('racecar', 'cmake_prefix_path')
+[1.464s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/hook/cmake_prefix_path.ps1'
+[1.465s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/hook/cmake_prefix_path.dsv'
+[1.465s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/hook/cmake_prefix_path.sh'
+[1.466s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/bin'
+[1.466s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/lib/pkgconfig/racecar.pc'
+[1.466s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/lib/python3.8/site-packages'
+[1.466s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/bin'
+[1.466s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/package.ps1'
+[1.467s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/package.dsv'
+[1.467s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/package.sh'
+[1.468s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/package.bash'
+[1.468s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/racecar/package.zsh'
+[1.468s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar/share/colcon-core/packages/racecar)
+[1.908s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/ackermann_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake /home/zhangtx/f1tenth_project/Desktop3/Desktop/src/system/ackermann_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs
+[1.911s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/ackermann_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake --build /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/ackermann_msgs -- -j8 -l8
+[3.546s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(racecar_description)
+[3.546s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description' for CMake module files
+[3.547s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake --install /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_description
+[3.547s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description' for CMake config files
+[3.551s] Level 1:colcon.colcon_core.shell:create_environment_hook('racecar_description', 'cmake_prefix_path')
+[3.551s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/hook/cmake_prefix_path.ps1'
+[3.552s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/hook/cmake_prefix_path.dsv'
+[3.552s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/hook/cmake_prefix_path.sh'
+[3.553s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/bin'
+[3.553s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/lib/pkgconfig/racecar_description.pc'
+[3.553s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/lib/python3.8/site-packages'
+[3.553s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/bin'
+[3.553s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/package.ps1'
+[3.554s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/package.dsv'
+[3.554s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/package.sh'
+[3.555s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/package.bash'
+[3.555s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/package.zsh'
+[3.555s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/colcon-core/packages/racecar_description)
+[3.556s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(racecar_description)
+[3.556s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description' for CMake module files
+[3.556s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description' for CMake config files
+[3.560s] Level 1:colcon.colcon_core.shell:create_environment_hook('racecar_description', 'cmake_prefix_path')
+[3.560s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/hook/cmake_prefix_path.ps1'
+[3.561s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/hook/cmake_prefix_path.dsv'
+[3.561s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/hook/cmake_prefix_path.sh'
+[3.562s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/bin'
+[3.562s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/lib/pkgconfig/racecar_description.pc'
+[3.562s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/lib/python3.8/site-packages'
+[3.562s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/bin'
+[3.563s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/package.ps1'
+[3.564s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/package.dsv'
+[3.564s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/package.sh'
+[3.565s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/package.bash'
+[3.565s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/racecar_description/package.zsh'
+[3.566s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description/share/colcon-core/packages/racecar_description)
+[4.288s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/ackermann_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake --build /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/ackermann_msgs -- -j8 -l8
+[4.292s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/ackermann_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake --install /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/ackermann_msgs
+[4.929s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ackermann_msgs)
+[4.929s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs' for CMake module files
+[4.929s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/ackermann_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /bin/cmake --install /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/ackermann_msgs
+[4.930s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs' for CMake config files
+[4.930s] Level 1:colcon.colcon_core.shell:create_environment_hook('ackermann_msgs', 'cmake_prefix_path')
+[4.930s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/hook/cmake_prefix_path.ps1'
+[4.931s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/hook/cmake_prefix_path.dsv'
+[4.931s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/hook/cmake_prefix_path.sh'
+[4.932s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/lib'
+[4.932s] Level 1:colcon.colcon_core.shell:create_environment_hook('ackermann_msgs', 'ld_library_path_lib')
+[4.932s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/hook/ld_library_path_lib.ps1'
+[4.932s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/hook/ld_library_path_lib.dsv'
+[4.933s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/hook/ld_library_path_lib.sh'
+[4.933s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/bin'
+[4.933s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/lib/pkgconfig/ackermann_msgs.pc'
+[4.933s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/lib/python3.8/site-packages'
+[4.933s] Level 1:colcon.colcon_core.shell:create_environment_hook('ackermann_msgs', 'pythonpath')
+[4.933s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/hook/pythonpath.ps1'
+[4.934s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/hook/pythonpath.dsv'
+[4.934s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/hook/pythonpath.sh'
+[4.934s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/bin'
+[4.934s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/package.ps1'
+[4.935s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/package.dsv'
+[4.935s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/package.sh'
+[4.936s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/package.bash'
+[4.936s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/package.zsh'
+[4.936s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/colcon-core/packages/ackermann_msgs)
+[4.936s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ackermann_msgs)
+[4.937s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs' for CMake module files
+[4.937s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs' for CMake config files
+[4.937s] Level 1:colcon.colcon_core.shell:create_environment_hook('ackermann_msgs', 'cmake_prefix_path')
+[4.938s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/hook/cmake_prefix_path.ps1'
+[4.938s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/hook/cmake_prefix_path.dsv'
+[4.938s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/hook/cmake_prefix_path.sh'
+[4.939s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/lib'
+[4.939s] Level 1:colcon.colcon_core.shell:create_environment_hook('ackermann_msgs', 'ld_library_path_lib')
+[4.939s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/hook/ld_library_path_lib.ps1'
+[4.939s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/hook/ld_library_path_lib.dsv'
+[4.940s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/hook/ld_library_path_lib.sh'
+[4.940s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/bin'
+[4.940s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/lib/pkgconfig/ackermann_msgs.pc'
+[4.940s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/lib/python3.8/site-packages'
+[4.940s] Level 1:colcon.colcon_core.shell:create_environment_hook('ackermann_msgs', 'pythonpath')
+[4.940s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/hook/pythonpath.ps1'
+[4.941s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/hook/pythonpath.dsv'
+[4.942s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/hook/pythonpath.sh'
+[4.942s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/bin'
+[4.943s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/package.ps1'
+[4.943s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/package.dsv'
+[4.943s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/package.sh'
+[4.944s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/package.bash'
+[4.944s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/ackermann_msgs/package.zsh'
+[4.945s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs/share/colcon-core/packages/ackermann_msgs)
+[4.945s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/src/racecar_control' with build type 'ament_cmake'
+[4.946s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/src/racecar_control'
+[4.946s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.946s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.953s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/src/racecar_gazebo' with build type 'ament_cmake'
+[4.953s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/src/racecar_gazebo'
+[4.954s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.954s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.962s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_control': CMAKE_PREFIX_PATH=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar:/opt/ros/foxy /bin/cmake /home/zhangtx/f1tenth_project/Desktop3/Desktop/src/racecar_control -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control
+[4.966s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_gazebo': CMAKE_PREFIX_PATH=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar:/opt/ros/foxy /bin/cmake /home/zhangtx/f1tenth_project/Desktop3/Desktop/src/racecar_gazebo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo
+[5.663s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_control' returned '0': CMAKE_PREFIX_PATH=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar:/opt/ros/foxy /bin/cmake /home/zhangtx/f1tenth_project/Desktop3/Desktop/src/racecar_control -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control
+[5.667s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_control': CMAKE_PREFIX_PATH=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar:/opt/ros/foxy /bin/cmake --build /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_control -- -j8 -l8
+[5.707s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_control' returned '0': CMAKE_PREFIX_PATH=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar:/opt/ros/foxy /bin/cmake --build /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_control -- -j8 -l8
+[5.711s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_control': CMAKE_PREFIX_PATH=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar:/opt/ros/foxy /bin/cmake --install /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_control
+[5.919s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(racecar_control)
+[5.920s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control' for CMake module files
+[5.920s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_control' returned '0': CMAKE_PREFIX_PATH=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar:/opt/ros/foxy /bin/cmake --install /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_control
+[5.920s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control' for CMake config files
+[5.921s] Level 1:colcon.colcon_core.shell:create_environment_hook('racecar_control', 'cmake_prefix_path')
+[5.921s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/hook/cmake_prefix_path.ps1'
+[5.921s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/hook/cmake_prefix_path.dsv'
+[5.921s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/hook/cmake_prefix_path.sh'
+[5.922s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/lib'
+[5.922s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/bin'
+[5.922s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/lib/pkgconfig/racecar_control.pc'
+[5.922s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/lib/python3.8/site-packages'
+[5.922s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/bin'
+[5.923s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/package.ps1'
+[5.923s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/package.dsv'
+[5.923s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/package.sh'
+[5.924s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/package.bash'
+[5.924s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/package.zsh'
+[5.924s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/colcon-core/packages/racecar_control)
+[5.925s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(racecar_control)
+[5.925s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control' for CMake module files
+[5.925s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control' for CMake config files
+[5.925s] Level 1:colcon.colcon_core.shell:create_environment_hook('racecar_control', 'cmake_prefix_path')
+[5.926s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/hook/cmake_prefix_path.ps1'
+[5.926s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/hook/cmake_prefix_path.dsv'
+[5.927s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/hook/cmake_prefix_path.sh'
+[5.927s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/lib'
+[5.927s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/bin'
+[5.927s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/lib/pkgconfig/racecar_control.pc'
+[5.927s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/lib/python3.8/site-packages'
+[5.928s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/bin'
+[5.928s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/package.ps1'
+[5.928s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/package.dsv'
+[5.929s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/package.sh'
+[5.929s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/package.bash'
+[5.930s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/package.zsh'
+[5.930s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/colcon-core/packages/racecar_control)
+[6.514s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_gazebo' returned '0': CMAKE_PREFIX_PATH=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar:/opt/ros/foxy /bin/cmake /home/zhangtx/f1tenth_project/Desktop3/Desktop/src/racecar_gazebo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo
+[6.517s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_gazebo': CMAKE_PREFIX_PATH=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar:/opt/ros/foxy /bin/cmake --build /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_gazebo -- -j8 -l8
+[11.175s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_gazebo' returned '0': CMAKE_PREFIX_PATH=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar:/opt/ros/foxy /bin/cmake --build /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_gazebo -- -j8 -l8
+[11.178s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_gazebo': CMAKE_PREFIX_PATH=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar:/opt/ros/foxy /bin/cmake --install /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_gazebo
+[11.842s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(racecar_gazebo)
+[11.842s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_gazebo' returned '0': CMAKE_PREFIX_PATH=/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_description:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/ackermann_msgs:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control:/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar:/opt/ros/foxy /bin/cmake --install /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_gazebo
+[11.843s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo' for CMake module files
+[11.843s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo' for CMake config files
+[11.844s] Level 1:colcon.colcon_core.shell:create_environment_hook('racecar_gazebo', 'cmake_prefix_path')
+[11.844s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/share/racecar_gazebo/hook/cmake_prefix_path.ps1'
+[11.844s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/share/racecar_gazebo/hook/cmake_prefix_path.dsv'
+[11.845s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/share/racecar_gazebo/hook/cmake_prefix_path.sh'
+[11.845s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/lib'
+[11.845s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/bin'
+[11.845s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/lib/pkgconfig/racecar_gazebo.pc'
+[11.845s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/lib/python3.8/site-packages'
+[11.846s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/bin'
+[11.846s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/share/racecar_gazebo/package.ps1'
+[11.846s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/share/racecar_gazebo/package.dsv'
+[11.846s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/share/racecar_gazebo/package.sh'
+[11.847s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/share/racecar_gazebo/package.bash'
+[11.847s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/share/racecar_gazebo/package.zsh'
+[11.847s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/share/colcon-core/packages/racecar_gazebo)
+[11.847s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(racecar_gazebo)
+[11.848s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo' for CMake module files
+[11.848s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo' for CMake config files
+[11.849s] Level 1:colcon.colcon_core.shell:create_environment_hook('racecar_gazebo', 'cmake_prefix_path')
+[11.849s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/share/racecar_gazebo/hook/cmake_prefix_path.ps1'
+[11.850s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/share/racecar_gazebo/hook/cmake_prefix_path.dsv'
+[11.850s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/share/racecar_gazebo/hook/cmake_prefix_path.sh'
+[11.851s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/lib'
+[11.851s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/bin'
+[11.851s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/lib/pkgconfig/racecar_gazebo.pc'
+[11.851s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/lib/python3.8/site-packages'
+[11.851s] Level 1:colcon.colcon_core.environment:checking '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/bin'
+[11.851s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/share/racecar_gazebo/package.ps1'
+[11.852s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/share/racecar_gazebo/package.dsv'
+[11.852s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/share/racecar_gazebo/package.sh'
+[11.852s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/share/racecar_gazebo/package.bash'
+[11.853s] INFO:colcon.colcon_core.shell:Creating package script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/share/racecar_gazebo/package.zsh'
+[11.853s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_gazebo/share/colcon-core/packages/racecar_gazebo)
+[11.854s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[11.854s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[11.854s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[11.854s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[11.859s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[11.859s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[11.859s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[11.871s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[11.872s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/local_setup.ps1'
+[11.872s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/_local_setup_util_ps1.py'
+[11.874s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/setup.ps1'
+[11.875s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/local_setup.sh'
+[11.875s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/_local_setup_util_sh.py'
+[11.876s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/setup.sh'
+[11.876s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/local_setup.bash'
+[11.877s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/setup.bash'
+[11.878s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/local_setup.zsh'
+[11.879s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/zhangtx/f1tenth_project/Desktop3/Desktop/install/setup.zsh'

@@ -1,0 +1,46 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Check for working C compiler: /bin/cc
+-- Check for working C compiler: /bin/cc -- works
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Check for working CXX compiler: /bin/c++
+-- Check for working CXX compiler: /bin/c++ -- works
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+-- Found PythonInterp: /bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+-- Using PYTHON_EXECUTABLE: /bin/python3
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/zhangtx/f1tenth_project/Desktop3/Desktop/build/racecar_control
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/config/racecar_control.yaml
+-- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/launch/gazebo_sim_joy.launch
+-- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/launch/racecar_control.launch
+-- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/launch/racecar_control.launch.py
+-- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/launch/teleop.launch
+-- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/launch/teleop.launch.py
+-- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/lib/racecar_control/keyboard_teleop.py
+-- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/lib/racecar_control/servo_commands.py
+-- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/ament_index/resource_index/package_run_dependencies/racecar_control
+-- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/ament_index/resource_index/parent_prefix_path/racecar_control
+-- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/environment/ament_prefix_path.sh
+-- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/environment/ament_prefix_path.dsv
+-- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/environment/path.sh
+-- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/environment/path.dsv
+-- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/local_setup.bash
+-- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/local_setup.sh
+-- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/local_setup.zsh
+-- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/local_setup.dsv
+-- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/package.dsv
+-- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/ament_index/resource_index/packages/racecar_control
+-- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/cmake/racecar_controlConfig.cmake
+-- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/cmake/racecar_controlConfig-version.cmake
+-- Symlinking: /home/zhangtx/f1tenth_project/Desktop3/Desktop/install/racecar_control/share/racecar_control/package.xml

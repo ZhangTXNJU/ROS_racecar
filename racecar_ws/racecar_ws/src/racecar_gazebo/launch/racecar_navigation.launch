@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<launch>
+  <!-- Arguments for flexible map and world selection -->
+  <arg name="world_name" default="square_spurs" doc="World file name (without .world extension)"/>
+  <arg name="map_file" default="spurs_final_map.yaml" doc="Map file name (with .yaml extension)"/>
+  <arg name="x_pos" default="0.0" doc="Initial X position"/>
+  <arg name="y_pos" default="0.0" doc="Initial Y position"/>
+  <arg name="z_pos" default="0.0" doc="Initial Z position"/>
+
+  <!-- Launch the racecar without keyboard teleop -->
+  <include file="$(find racecar_gazebo)/launch/racecar_navigation_base.launch">
+    <arg name="world_name" value="$(arg world_name)"/>
+    <arg name="x_pos" value="$(arg x_pos)"/>
+    <arg name="y_pos" value="$(arg y_pos)"/>
+    <arg name="z_pos" value="$(arg z_pos)"/>
+  </include>
+
+  <!-- Launch the specified map -->
+  <node name="map_server" pkg="map_server" type="map_server" args="$(find racecar_gazebo)/map/$(arg map_file)" />
+
+  <!--Launch the move base with time elastic band-->
+  <param name="/use_sim_time" value="true"/>
+  <node pkg="move_base" type="move_base" respawn="false" name="move_base" output="screen">
+    <rosparam file="$(find racecar_gazebo)/config/costmap_common_params.yaml" command="load" ns="global_costmap" />
+    <rosparam file="$(find racecar_gazebo)/config/costmap_common_params.yaml" command="load" ns="local_costmap" />
+    <rosparam file="$(find racecar_gazebo)/config/local_costmap_params.yaml" command="load" />
+    <rosparam file="$(find racecar_gazebo)/config/global_costmap_params.yaml" command="load" />
+    <rosparam file="$(find racecar_gazebo)/config/teb_local_planner_params.yaml" command="load" />
+
+    <param name="base_global_planner" value="global_planner/GlobalPlanner" />
+    <param name="planner_frequency" value="0.01" />
+    <param name="planner_patience" value="5.0" />
+
+    <param name="base_local_planner" value="teb_local_planner/TebLocalPlannerROS" />
+    <param name="controller_frequency" value="5.0" />
+    <param name="controller_patience" value="15.0" />
+
+    <param name="clearing_rotation_allowed" value="false" />
+  </node>
+
+  <!-- Path pursuit node to convert move_base path to Ackermann commands -->
+  <node pkg="racecar_gazebo" type="path_pursuit.py" name="path_pursuit" output="screen" />
+
+  <!-- Launch RViz for visualization -->
+  <node name="rviz" pkg="rviz" type="rviz" args="-d $(find racecar_gazebo)/config/racecar_rviz.rviz" />
+
+</launch>

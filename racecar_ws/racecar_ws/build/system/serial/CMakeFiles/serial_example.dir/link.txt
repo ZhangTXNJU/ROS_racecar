@@ -1,0 +1,1 @@
+/bin/c++    -rdynamic CMakeFiles/serial_example.dir/examples/serial_example.cc.o  -o /home/zhangtx/f1tenth_project/racecar_ws/racecar_ws/devel/lib/serial/serial_example  -Wl,-rpath,/home/zhangtx/f1tenth_project/racecar_ws/racecar_ws/devel/lib /home/zhangtx/f1tenth_project/racecar_ws/racecar_ws/devel/lib/libserial.so -lrt -lpthread 

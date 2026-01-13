@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<launch>
+  <!-- 优化的square_spurs导航系统 -->
+
+  <!-- 加载环境 -->
+  <include file="$(find racecar_gazebo)/launch/racecar_navigation_base.launch">
+    <arg name="world_name" value="square_spurs"/>
+  </include>
+
+  <!-- 加载优化后的地图 -->
+  <node name="map_server" pkg="map_server" type="map_server"
+        args="$(find racecar_gazebo)/map/spurs_optimized_map.yaml" />
+
+  <!-- 优化的move_base配置 -->
+  <param name="/use_sim_time" value="true"/>
+  <node pkg="move_base" type="move_base" respawn="false" name="move_base" output="screen">
+
+    <!-- 使用优化的代价地图配置 -->
+    <rosparam file="$(find racecar_gazebo)/config/costmap_spurs_optimized.yaml" command="load" ns="global_costmap" />
+    <rosparam file="$(find racecar_gazebo)/config/costmap_spurs_optimized.yaml" command="load" ns="local_costmap" />
+    <rosparam file="$(find racecar_gazebo)/config/local_costmap_params.yaml" command="load" />
+    <rosparam file="$(find racecar_gazebo)/config/global_costmap_params.yaml" command="load" />
+    <rosparam file="$(find racecar_gazebo)/config/teb_local_planner_params.yaml" command="load" />
+
+    <!-- 优化的全局规划器 -->
+    <param name="base_global_planner" value="global_planner/GlobalPlanner" />
+    <param name="planner_frequency" value="5.0" />      <!-- 提高规划频率 -->
+    <param name="planner_patience" value="3.0" />       <!-- 减少等待时间 -->
+
+    <!-- 优化的局部规划器 -->
+    <param name="base_local_planner" value="teb_local_planner/TebLocalPlannerROS" />
+    <param name="controller_frequency" value="10.0" />   <!-- 提高控制频率 -->
+    <param name="controller_patience" value="5.0" />     <!-- 减少等待时间 -->
+
+    <!-- 优化行为 -->
+    <param name="clearing_rotation_allowed" value="false" />
+    <param name="conservative_reset_dist" value="0.1" />
+
+    <!-- 恢复行为优化 -->
+    <param name="recovery_behavior_enabled" value="true" />
+    <param name="clearing_rotation_allowed" value="true" />
+
+  </node>
+
+  <!-- 优化的路径跟踪 -->
+  <node pkg="racecar_gazebo" type="path_pursuit.py" name="path_pursuit" output="screen" />
+
+  <!-- RViz可视化 -->
+  <node name="rviz" pkg="rviz" type="rviz" args="-d $(find racecar_gazebo)/config/racecar_rviz.rviz" />
+
+</launch>

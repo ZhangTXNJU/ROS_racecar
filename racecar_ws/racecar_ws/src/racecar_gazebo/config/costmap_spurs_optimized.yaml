@@ -1,0 +1,30 @@
+# 针对square_spurs环境优化的代价地图参数
+
+# 小车轮廓 - Ackermann转向小车
+footprint: [ [-0.1,-0.125], [0.5,-0.125], [0.5,0.125], [-0.1,0.125] ]
+
+transform_tolerance: 0.1  # 降低容忍度，提高精度
+map_type: costmap
+
+# 障碍物层 - 为square_spurs优化
+obstacle_layer:
+  enabled: true
+  obstacle_range: 8.0      # 增加检测范围，覆盖整个赛道
+  raytrace_range: 9.0      # 增加光线追踪范围
+  inflation_radius: 0.3    # 稍微增加安全距离
+  track_unknown_space: false
+  combination_method: 1
+
+  observation_sources: laser_scan_sensor
+  laser_scan_sensor: {data_type: LaserScan, topic: scan, marking: true, clearing: true}
+
+# 膨胀层 - 优化安全区域
+inflation_layer:
+  enabled: true
+  cost_scaling_factor: 5.0  # 降低衰减因子，增加安全区域范围
+  inflation_radius: 0.4     # 为square_spurs环境优化
+
+# 静态层 - 地图层
+static_layer:
+  enabled: true
+  map_topic: "/map"

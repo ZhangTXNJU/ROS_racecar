@@ -1,0 +1,212 @@
+<?xml version="1.0"?>
+<sdf version='1.6'>
+  <world name='square_spurs_world'>
+    <light name='sun' type='directional'>
+      <cast_shadows>1</cast_shadows>
+      <pose>0 0 10 0 -0 0</pose>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.1 0.1 0.1 1</specular>
+      <attenuation>
+        <range>1000</range>
+        <constant>0.9</constant>
+        <linear>0.01</linear>
+        <quadratic>0.001</quadratic>
+      </attenuation>
+      <direction>-0.5 0.5 -1</direction>
+    </light>
+
+    <physics name='default_physics' default='0' type='ode'>
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1</real_time_factor>
+      <real_time_update_rate>1000</real_time_update_rate>
+    </physics>
+
+    <scene>
+      <ambient>0.4 0.4 0.4 1</ambient>
+      <background>0.7 0.7 0.7 1</background>
+      <shadows>1</shadows>
+    </scene>
+
+    <!-- Base ground -->
+    <model name='ground_plane'>
+      <static>true</static>
+      <link name='link'>
+        <collision name='collision'>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>200 200</size>
+            </plane>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>100</mu>
+                <mu2>50</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name='visual'>
+          <cast_shadows>false</cast_shadows>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>200 200</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Grey</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Track walls: outer 30x30, inner 24x24, lane width 3m -->
+    <model name='track_walls'>
+      <static>true</static>
+
+      <!-- Outer square -->
+      <link name='outer_n'>
+        <pose>0 15 0.5 0 0 0</pose>
+        <collision name='collision'>
+          <geometry><box><size>30 0.2 1.0</size></box></geometry>
+        </collision>
+        <visual name='visual'>
+          <geometry><box><size>30 0.2 1.0</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/White</name></script></material>
+        </visual>
+      </link>
+      <link name='outer_s'>
+        <pose>0 -15 0.5 0 0 0</pose>
+        <collision name='collision'>
+          <geometry><box><size>30 0.2 1.0</size></box></geometry>
+        </collision>
+        <visual name='visual'>
+          <geometry><box><size>30 0.2 1.0</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/White</name></script></material>
+        </visual>
+      </link>
+      <link name='outer_w_mid'>
+        <pose>-15 0 0.5 0 0 0</pose>
+        <collision name='collision'>
+          <geometry><box><size>0.2 24 1.0</size></box></geometry>
+        </collision>
+        <visual name='visual'>
+          <geometry><box><size>0.2 24 1.0</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/White</name></script></material>
+        </visual>
+      </link>
+      <link name='outer_e_mid'>
+        <pose>15 0 0.5 0 0 0</pose>
+        <collision name='collision'>
+          <geometry><box><size>0.2 24 1.0</size></box></geometry>
+        </collision>
+        <visual name='visual'>
+          <geometry><box><size>0.2 24 1.0</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/White</name></script></material>
+        </visual>
+      </link>
+
+      <!-- Inner square -->
+      <link name='inner_n'>
+        <pose>0 12 0.5 0 0 0</pose>
+        <collision name='collision'>
+          <geometry><box><size>24 0.2 1.0</size></box></geometry>
+        </collision>
+        <visual name='visual'>
+          <geometry><box><size>24 0.2 1.0</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Yellow</name></script></material>
+        </visual>
+      </link>
+      <link name='inner_s'>
+        <pose>0 -12 0.5 0 0 0</pose>
+        <collision name='collision'>
+          <geometry><box><size>24 0.2 1.0</size></box></geometry>
+        </collision>
+        <visual name='visual'>
+          <geometry><box><size>24 0.2 1.0</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Yellow</name></script></material>
+        </visual>
+      </link>
+      <link name='inner_w_mid'>
+        <pose>-12 0 0.5 0 0 0</pose>
+        <collision name='collision'>
+          <geometry><box><size>0.2 24 1.0</size></box></geometry>
+        </collision>
+        <visual name='visual'>
+          <geometry><box><size>0.2 24 1.0</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Yellow</name></script></material>
+        </visual>
+      </link>
+      <link name='inner_e_mid'>
+        <pose>12 0 0.5 0 0 0</pose>
+        <collision name='collision'>
+          <geometry><box><size>0.2 24 1.0</size></box></geometry>
+        </collision>
+        <visual name='visual'>
+          <geometry><box><size>0.2 24 1.0</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Yellow</name></script></material>
+        </visual>
+      </link>
+
+      <!-- Spurs at four corners: extend corridor outwards along axes (length 12m) -->
+      <!-- Top-right (+x) -->
+      <link name='spur_tr_outer_x'>
+        <pose>21 15 0.5 0 0 0</pose>
+        <collision name='collision'><geometry><box><size>12 0.2 1.0</size></box></geometry></collision>
+        <visual name='visual'><geometry><box><size>12 0.2 1.0</size></box></geometry></visual>
+      </link>
+      <link name='spur_tr_inner_x'>
+        <pose>21 12 0.5 0 0 0</pose>
+        <collision name='collision'><geometry><box><size>12 0.2 1.0</size></box></geometry></collision>
+        <visual name='visual'><geometry><box><size>12 0.2 1.0</size></box></geometry></visual>
+      </link>
+      <!-- Removed N/S spurs to keep only E/W extensions -->
+
+      <!-- Top-left (-x, +y) -->
+      <link name='spur_tl_outer_x'>
+        <pose>-21 15 0.5 0 0 0</pose>
+        <collision name='collision'><geometry><box><size>12 0.2 1.0</size></box></geometry></collision>
+        <visual name='visual'><geometry><box><size>12 0.2 1.0</size></box></geometry></visual>
+      </link>
+      <link name='spur_tl_inner_x'>
+        <pose>-21 12 0.5 0 0 0</pose>
+        <collision name='collision'><geometry><box><size>12 0.2 1.0</size></box></geometry></collision>
+        <visual name='visual'><geometry><box><size>12 0.2 1.0</size></box></geometry></visual>
+      </link>
+      
+
+      <!-- Bottom-left (-x, -y) -->
+      <link name='spur_bl_outer_x'>
+        <pose>-21 -15 0.5 0 0 0</pose>
+        <collision name='collision'><geometry><box><size>12 0.2 1.0</size></box></geometry></collision>
+        <visual name='visual'><geometry><box><size>12 0.2 1.0</size></box></geometry></visual>
+      </link>
+      <link name='spur_bl_inner_x'>
+        <pose>-21 -12 0.5 0 0 0</pose>
+        <collision name='collision'><geometry><box><size>12 0.2 1.0</size></box></geometry></collision>
+        <visual name='visual'><geometry><box><size>12 0.2 1.0</size></box></geometry></visual>
+      </link>
+      
+
+      <!-- Bottom-right (+x, -y) -->
+      <link name='spur_br_outer_x'>
+        <pose>21 -15 0.5 0 0 0</pose>
+        <collision name='collision'><geometry><box><size>12 0.2 1.0</size></box></geometry></collision>
+        <visual name='visual'><geometry><box><size>12 0.2 1.0</size></box></geometry></visual>
+      </link>
+      <link name='spur_br_inner_x'>
+        <pose>21 -12 0.5 0 0 0</pose>
+        <collision name='collision'><geometry><box><size>12 0.2 1.0</size></box></geometry></collision>
+        <visual name='visual'><geometry><box><size>12 0.2 1.0</size></box></geometry></visual>
+      </link>
+      
+
+    </model>
+
+  </world>
+</sdf>

@@ -1,0 +1,40 @@
+<launch>
+  <!-- 集成的SLAM建图和导航系统 - 参考原项目设计 -->
+
+  <!-- 1. 启动环境 -->
+  <include file="$(find racecar_gazebo)/launch/racecar.launch">
+    <arg name="world_name" value="square_spurs"/>
+  </include>
+
+  <!-- 2. 启动SLAM建图 -->
+  <include file="$(find racecar_gazebo)/launch/gmapping_spurs_optimized.launch"/>
+
+  <!-- 3. 启动导航系统 -->
+  <param name="/use_sim_time" value="true"/>
+  <node pkg="move_base" type="move_base" respawn="false" name="move_base" output="screen">
+    <!-- 使用原项目的配置，适配square_spurs -->
+    <rosparam file="$(find racecar_gazebo)/config/costmap_spurs_optimized.yaml" command="load" ns="global_costmap" />
+    <rosparam file="$(find racecar_gazebo)/config/costmap_spurs_optimized.yaml" command="load" ns="local_costmap" />
+    <rosparam file="$(find racecar_gazebo)/config/local_costmap_params.yaml" command="load" />
+    <rosparam file="$(find racecar_gazebo)/config/global_costmap_params.yaml" command="load" />
+    <rosparam file="$(find racecar_gazebo)/config/teb_local_planner_params.yaml" command="load" />
+
+    <!-- 参考原项目参数 -->
+    <param name="base_global_planner" value="global_planner/GlobalPlanner" />
+    <param name="planner_frequency" value="1.0" />
+    <param name="planner_patience" value="5.0" />
+
+    <param name="base_local_planner" value="teb_local_planner/TebLocalPlannerROS" />
+    <param name="controller_frequency" value="5.0" />
+    <param name="controller_patience" value="15.0" />
+
+    <param name="clearing_rotation_allowed" value="false" />
+  </node>
+
+  <!-- 4. 路径跟踪 -->
+  <node pkg="racecar_gazebo" type="path_pursuit.py" name="path_pursuit" output="screen" />
+
+  <!-- 5. RViz可视化 -->
+  <node name="rviz" pkg="rviz" type="rviz" args="-d $(find racecar_gazebo)/config/racecar_rviz.rviz" />
+
+</launch>
